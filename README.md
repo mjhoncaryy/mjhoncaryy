@@ -49,16 +49,6 @@ I started in software. I studied Computer Software Engineering at SMK Gracia (20
   </tr>
 </table>
 
-```mermaid
-flowchart LR
-    S1[pH sensor] --> MCU
-    S2[Temperature sensor] --> MCU
-    S3[Turbidity sensor] --> MCU
-    MCU[ESP32 · C++] -->|Wi-Fi| B[Blynk Cloud]
-    B --> D[Live dashboard]
-    B --> A[Alert when out of range]
-```
-
 ## Hardware and Lab Work
 
 **Mini FM Transmitter** (Oct to Dec 2025). A transmitter built from a transistor, resistors, capacitors, a hand-wound coil, a microphone, and an antenna. An LC oscillator generates the carrier, the microphone signal modulates its frequency, and a transistor stage amplifies it before the antenna. A regular FM radio tuned to the same frequency plays the audio back.
