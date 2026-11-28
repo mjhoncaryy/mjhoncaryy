@@ -1,19 +1,16 @@
 <div align="center">
   <h1>Michael Jhoncary</h1>
 
-  <p><strong>Electrical Engineering student at Universitas Pendidikan Indonesia.<br>I build sensor and IoT prototypes, then analyze the data they produce.</strong></p>
+  <p><strong>Electrical Engineering student at Universitas Pendidikan Indonesia</strong></p>
+
+  <p>I build connected sensor prototypes and use Python to analyze the data they collect.</p>
+
+  <p>R&amp;D Staff at IEEE UPI Student Branch · Bandung, Indonesia</p>
 
   <p>
-    R&amp;D Staff, IEEE UPI Student Branch · Bandung, Indonesia
-  </p>
-
-  <p>
-    <a href="https://www.linkedin.com/in/michaeljhoncary/">
-      <img src="https://img.shields.io/badge/LinkedIn-michaeljhoncary-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-    </a>
-    <a href="https://github.com/mjhoncaryy?tab=repositories">
-      <img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories">
-    </a>
+    <a href="#featured-real-time-water-quality-monitoring"><strong>Water quality project</strong></a>
+    · <a href="https://github.com/mjhoncaryy?tab=repositories">GitHub repositories</a>
+    · <a href="https://www.linkedin.com/in/michaeljhoncary/">LinkedIn</a>
   </p>
 </div>
 
