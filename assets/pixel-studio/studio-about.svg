@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="230" viewBox="0 0 880 230" role="img" aria-labelledby="title description">
+  <title id="title">About Michael Jhoncary</title>
+  <desc id="description">i build ESP32 projects and spend way too long calibrating that one pH sensor. Indonesia · 10 followers · 21 repositories · ★ 0 stars</desc>
+  <style>
+svg {
+  --panel: #161b22;
+  --border: #2a3038;
+  --text: #f0f6fc;
+  --muted: #a4b1c0;
+  --accent: #55cf67;
+  --empty: #222a35;
+  --level1: #0e4429;
+  --level2: #006d32;
+  --level3: #26a641;
+  --level4: #39d353;
+}
+@media (prefers-color-scheme: light) {
+  svg {
+    --panel: #f6f8fa;
+    --border: #d0d7de;
+    --text: #1f2328;
+    --muted: #505b68;
+    --accent: #1a7632;
+    --empty: #e2e8ee;
+    --level1: #b1e5ba;
+    --level2: #59c370;
+    --level3: #309c4a;
+    --level4: #176d33;
+  }
+}
+.sans { font-family: system-ui, sans-serif; }
+.mono { font-family: "Courier New", monospace; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animated { animation: none; }
+}
+  </style>
+<rect x=".5" y=".5" width="879" height="229" rx="12" fill="var(--panel)" stroke="var(--border)"/>
+  <path d="M36 40h2v2h-2zM38 42h2v2h-2zM40 44h2v2h-2zM42 46h2v2h-2zM40 48h2v2h-2zM38 50h2v2h-2zM36 52h2v2h-2zM62 40h2v2h-2zM64 40h2v2h-2zM66 40h2v2h-2zM60 42h2v2h-2zM68 42h2v2h-2zM60 44h2v2h-2zM68 44h2v2h-2zM60 46h2v2h-2zM62 46h2v2h-2zM64 46h2v2h-2zM66 46h2v2h-2zM68 46h2v2h-2zM60 48h2v2h-2zM68 48h2v2h-2zM60 50h2v2h-2zM68 50h2v2h-2zM60 52h2v2h-2zM68 52h2v2h-2zM72 40h2v2h-2zM74 40h2v2h-2zM76 40h2v2h-2zM78 40h2v2h-2zM72 42h2v2h-2zM80 42h2v2h-2zM72 44h2v2h-2zM80 44h2v2h-2zM72 46h2v2h-2zM74 46h2v2h-2zM76 46h2v2h-2zM78 46h2v2h-2zM72 48h2v2h-2zM80 48h2v2h-2zM72 50h2v2h-2zM80 50h2v2h-2zM72 52h2v2h-2zM74 52h2v2h-2zM76 52h2v2h-2zM78 52h2v2h-2zM86 40h2v2h-2zM88 40h2v2h-2zM90 40h2v2h-2zM84 42h2v2h-2zM92 42h2v2h-2zM84 44h2v2h-2zM92 44h2v2h-2zM84 46h2v2h-2zM92 46h2v2h-2zM84 48h2v2h-2zM92 48h2v2h-2zM84 50h2v2h-2zM92 50h2v2h-2zM86 52h2v2h-2zM88 52h2v2h-2zM90 52h2v2h-2zM96 40h2v2h-2zM104 40h2v2h-2zM96 42h2v2h-2zM104 42h2v2h-2zM96 44h2v2h-2zM104 44h2v2h-2zM96 46h2v2h-2zM104 46h2v2h-2zM96 48h2v2h-2zM104 48h2v2h-2zM96 50h2v2h-2zM104 50h2v2h-2zM98 52h2v2h-2zM100 52h2v2h-2zM102 52h2v2h-2zM108 40h2v2h-2zM110 40h2v2h-2zM112 40h2v2h-2zM114 40h2v2h-2zM116 40h2v2h-2zM112 42h2v2h-2zM112 44h2v2h-2zM112 46h2v2h-2zM112 48h2v2h-2zM112 50h2v2h-2zM112 52h2v2h-2z" fill="var(--accent)" shape-rendering="crispEdges" aria-hidden="true"/>
+  <text x="36" y="104" class="sans" font-size="29" font-weight="800" fill="var(--text)">Michael Jhoncary</text>
+  <text x="36" y="141" class="sans" font-size="17" fill="var(--text)">i build ESP32 projects and spend way too long calibrating</text>
+  <text x="36" y="164" class="sans" font-size="17" fill="var(--text)">that one pH sensor.</text>
+  <text x="36" y="191" class="mono" font-size="13" fill="var(--muted)">Indonesia · 10 followers · 21 repositories · ★ 0 stars</text>
+  <rect x="725" y="58" width="126" height="126" fill="none" stroke="var(--text)" stroke-width="2"/>
+  <rect x="729" y="62" width="118" height="118" fill="var(--border)"/>
+  <image x="732" y="65" width="112" height="112" style="image-rendering:pixelated" href="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADAAMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APLzcTomJCzRZOxuwJA6fpUlnrEltuWI4Y8c8j8v1pobMEYZQygSnBH+z16/5x3qS4giltY1A8to1UA7QA2cHk+vNZtIVjeu/E+pXGjm2e5kLsPnkD4wvocdR8x/+v0rEub17qVldVfcwzLEoUNjjPQfyqvb24ZeWDnA+T3J6f1qNbYtMY5HjhwN3qM4yB+lO4uVHsWgXk9l4AnttWtdsbuiwhirb03nPQY49+tcDqms30U4jS4ZICD5aqoQL+AwP0pU8TXkWnDTZTHJDFjygPupjPoefX/9dZNx9pltRcb0dUJBOCcEAfzxUSbctdilFcpkpb3uFBQ4YEDEgpPsl/IgBQ7MFs7sjA6n8K9WMenBUVLThCWAZgcH1GAMVH9l04NkWMWMYwXbH86XObOg+55YdL1LeV8qTjoefTIFbvhrS7ifV4La7tpJYZAyswOCvDYI9xxge9dk1hYHOLdF+hNT2kZtzI9pGzyKu4Ise8nBGcDrnGacppoI0mnc4G+0q9tb+W3CGVYiVEnTcuODj3BH50+G0nVMG2UHOGIkOG/D8TXW2FwbtruaRHG6diqzJyBgdj75rQQRMQpto2J6YGD+lJuIlSluUC5o3mo8k1cs9MuL4FxiOBfvyvwo/wAT7CsnJLVnTYgD+prr/CELWct9dTRMXS2+SLIDEEjJx27cnsaox2kGnwJJCmGkQmOR1JkkIx90DhBg9Tz71a0Nrm3uo/NKKhJEqffMinqCRxnnrz2rlliOZ8sVcdjEnuYdsl1NE8k8jFginCnJ6cc+nT1qdDqbTSxW0KWyjADuQceuAOfoTirOtXmn2GsStp0EtwzD5mjQHBPUBuoHsKrJdapcKCkEduh/v5JqXh3N3m7oV1c//9k="/>
+</svg>

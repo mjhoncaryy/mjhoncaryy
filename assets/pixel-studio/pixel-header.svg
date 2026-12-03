@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="44" viewBox="0 0 880 44" role="img" aria-labelledby="title description">
+  <title id="title">Projects</title>
+  <desc id="description">Pinned GitHub projects</desc>
+  <style>
+svg {
+  --panel: #161b22;
+  --border: #2a3038;
+  --text: #f0f6fc;
+  --muted: #a4b1c0;
+  --accent: #55cf67;
+  --empty: #222a35;
+  --level1: #0e4429;
+  --level2: #006d32;
+  --level3: #26a641;
+  --level4: #39d353;
+}
+@media (prefers-color-scheme: light) {
+  svg {
+    --panel: #f6f8fa;
+    --border: #d0d7de;
+    --text: #1f2328;
+    --muted: #505b68;
+    --accent: #1a7632;
+    --empty: #e2e8ee;
+    --level1: #b1e5ba;
+    --level2: #59c370;
+    --level3: #309c4a;
+    --level4: #176d33;
+  }
+}
+.sans { font-family: system-ui, sans-serif; }
+.mono { font-family: "Courier New", monospace; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animated { animation: none; }
+}
+  </style>
+<path d="M0 14h3v3h-3zM3 17h3v3h-3zM6 20h3v3h-3zM9 23h3v3h-3zM6 26h3v3h-3zM3 29h3v3h-3zM0 32h3v3h-3zM36 14h3v3h-3zM39 14h3v3h-3zM42 14h3v3h-3zM45 14h3v3h-3zM36 17h3v3h-3zM48 17h3v3h-3zM36 20h3v3h-3zM48 20h3v3h-3zM36 23h3v3h-3zM39 23h3v3h-3zM42 23h3v3h-3zM45 23h3v3h-3zM36 26h3v3h-3zM36 29h3v3h-3zM36 32h3v3h-3zM54 14h3v3h-3zM57 14h3v3h-3zM60 14h3v3h-3zM63 14h3v3h-3zM54 17h3v3h-3zM66 17h3v3h-3zM54 20h3v3h-3zM66 20h3v3h-3zM54 23h3v3h-3zM57 23h3v3h-3zM60 23h3v3h-3zM63 23h3v3h-3zM54 26h3v3h-3zM60 26h3v3h-3zM54 29h3v3h-3zM63 29h3v3h-3zM54 32h3v3h-3zM66 32h3v3h-3zM75 14h3v3h-3zM78 14h3v3h-3zM81 14h3v3h-3zM72 17h3v3h-3zM84 17h3v3h-3zM72 20h3v3h-3zM84 20h3v3h-3zM72 23h3v3h-3zM84 23h3v3h-3zM72 26h3v3h-3zM84 26h3v3h-3zM72 29h3v3h-3zM84 29h3v3h-3zM75 32h3v3h-3zM78 32h3v3h-3zM81 32h3v3h-3zM96 14h3v3h-3zM99 14h3v3h-3zM102 14h3v3h-3zM99 17h3v3h-3zM99 20h3v3h-3zM99 23h3v3h-3zM99 26h3v3h-3zM90 29h3v3h-3zM99 29h3v3h-3zM93 32h3v3h-3zM96 32h3v3h-3zM108 14h3v3h-3zM111 14h3v3h-3zM114 14h3v3h-3zM117 14h3v3h-3zM120 14h3v3h-3zM108 17h3v3h-3zM108 20h3v3h-3zM108 23h3v3h-3zM111 23h3v3h-3zM114 23h3v3h-3zM117 23h3v3h-3zM108 26h3v3h-3zM108 29h3v3h-3zM108 32h3v3h-3zM111 32h3v3h-3zM114 32h3v3h-3zM117 32h3v3h-3zM120 32h3v3h-3zM129 14h3v3h-3zM132 14h3v3h-3zM135 14h3v3h-3zM138 14h3v3h-3zM126 17h3v3h-3zM126 20h3v3h-3zM126 23h3v3h-3zM126 26h3v3h-3zM126 29h3v3h-3zM129 32h3v3h-3zM132 32h3v3h-3zM135 32h3v3h-3zM138 32h3v3h-3zM144 14h3v3h-3zM147 14h3v3h-3zM150 14h3v3h-3zM153 14h3v3h-3zM156 14h3v3h-3zM150 17h3v3h-3zM150 20h3v3h-3zM150 23h3v3h-3zM150 26h3v3h-3zM150 29h3v3h-3zM150 32h3v3h-3zM165 14h3v3h-3zM168 14h3v3h-3zM171 14h3v3h-3zM174 14h3v3h-3zM162 17h3v3h-3zM162 20h3v3h-3zM165 23h3v3h-3zM168 23h3v3h-3zM171 23h3v3h-3zM174 26h3v3h-3zM174 29h3v3h-3zM162 32h3v3h-3zM165 32h3v3h-3zM168 32h3v3h-3zM171 32h3v3h-3z" fill="var(--accent)" shape-rendering="crispEdges" aria-hidden="true"/>
+  <path d="M195 24H880" fill="none" stroke="var(--border)" stroke-dasharray="6 6"/>
+</svg>

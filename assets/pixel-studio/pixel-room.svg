@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="448" viewBox="0 0 880 448" role="img" aria-labelledby="title description">
+  <title id="title">Michael Jhoncary&#x27;s pixel studio</title>
+  <desc id="description">A rainy pixel-art room with a scrolling public GitHub commit log, language books, and a sleeping cat.</desc>
+  <style>
+svg {
+  --panel: #161b22;
+  --border: #2a3038;
+  --text: #f0f6fc;
+  --muted: #a4b1c0;
+  --accent: #55cf67;
+  --empty: #222a35;
+  --level1: #0e4429;
+  --level2: #006d32;
+  --level3: #26a641;
+  --level4: #39d353;
+}
+@media (prefers-color-scheme: light) {
+  svg {
+    --panel: #f6f8fa;
+    --border: #d0d7de;
+    --text: #1f2328;
+    --muted: #505b68;
+    --accent: #1a7632;
+    --empty: #e2e8ee;
+    --level1: #b1e5ba;
+    --level2: #59c370;
+    --level3: #309c4a;
+    --level4: #176d33;
+  }
+}
+.sans { font-family: system-ui, sans-serif; }
+.mono { font-family: "Courier New", monospace; }
+svg {
+  --wall: #1c2130;
+  --stripe: #1e2434;
+  --glass: #7c91a5;
+  --wood: #694a34;
+  --plank: #3c2e25;
+  --seam: #32261e;
+}
+@media (prefers-color-scheme: light) {
+  svg {
+    --wall: #b2bdca;
+    --stripe: #b9c4d0;
+    --glass: #729cbf;
+    --wood: #9a6c4c;
+    --plank: #a68164;
+    --seam: #987155;
+  }
+}
+.rain { animation: rain 1.2s steps(8, end) infinite; }
+.clouds { animation: clouds 13s steps(12, end) infinite alternate; }
+.feed { animation: feed 15s steps(8, end) infinite; }
+.steam { animation: steam 2.7s steps(6, end) infinite; }
+.leaves { transform-origin: 168px 312px; animation: sway 4.2s steps(3) infinite alternate; }
+.lamp { animation: lamp 5s infinite alternate; }
+.tail { transform-origin: 704px 347px; animation: tail 3.8s steps(4) infinite alternate; }
+.cat { animation: breathe 3.3s steps(2, end) infinite alternate; }
+.sleep { animation: sleep 3.5s steps(6, end) infinite; }
+@keyframes rain { to { transform: translate(0, 53px); } }
+@keyframes clouds { to { transform: translateX(24px); } }
+@keyframes feed { to { transform: translateY(-136px); } }
+@keyframes steam { from { transform: translateY(5px); opacity: .75; } to { transform: translateY(-8px); opacity: 0; } }
+@keyframes sway { to { transform: rotate(4deg); } }
+@keyframes lamp { to { opacity: .065; } }
+@keyframes tail { to { transform: rotate(-11deg); } }
+@keyframes breathe { to { transform: translateY(-2px); } }
+@keyframes sleep { from { opacity: .7; } to { transform: translate(8px, -19px); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .animated { animation: none; }
+}
+  </style>
+<defs>
+    <clipPath id="room"><rect width="880" height="448" rx="12"/></clipPath>
+    <clipPath id="window">
+      <path d="M40 56h92v72H40z M140 56h92v72h-92z M40 136h92v72H40z M140 136h92v72h-92z"/>
+    </clipPath>
+    <clipPath id="screen"><rect x="336" y="120" width="224" height="128"/></clipPath>
+    <pattern id="wall" width="64" height="448" patternUnits="userSpaceOnUse">
+      <rect width="64" height="448" fill="var(--wall)"/>
+      <rect x="32" width="32" height="360" fill="var(--stripe)"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#room)" shape-rendering="crispEdges">
+    <rect width="880" height="360" fill="url(#wall)"/>
+    <rect y="360" width="880" height="88" fill="var(--plank)"/>
+    <path d="M0 352h880v8H0z" fill="var(--wood)"/>
+    <path d="M0 380h352v4H0z M360 380h176v4H360z M544 380h336v4H544z
+             M0 404h152v4H0z M160 404h176v4H160z M344 404h176v4H344z M528 404h176v4H528z M712 404h168v4H712z
+             M0 428h72v4H0z M80 428h208v4H80z M296 428h208v4H296z M512 428h176v4H512z M696 428h176v4H696z"
+          fill="var(--seam)"/>
+
+    <rect x="32" y="48" width="208" height="168" fill="#10151e"/>
+    <g clip-path="url(#window)">
+      <rect x="40" y="56" width="192" height="152" fill="var(--glass)"/>
+      <path class="clouds animated" d="M21 116h7v-8h8v-5h10v5h10v8h11v12H21z
+              M74 152h7v-8h11v-6h12v6h14v8h10v12H74z
+              M166 83h8v-7h11v-5h14v5h9v7h9v11h-51z" fill="#e7f0fa"/>
+      <path class="rain animated" d="M40 37h3v12h-3zM59 140h3v9h-3zM71 96h3v11h-3zM91 120h3v12h-3zM99 173h3v14h-3zM113 151h3v9h-3zM129 46h3v11h-3zM154 109h3v12h-3zM174 72h3v12h-3zM184 119h3v8h-3zM208 100h3v12h-3zM219 148h3v10h-3z" fill="#accaff"/>
+    </g>
+    <rect x="24" y="216" width="224" height="12" fill="var(--wood)"/>
+
+    <rect x="224" y="40" width="412" height="52" fill="#10151e"/>
+    <rect x="228" y="44" width="404" height="44" fill="#f4e8cf"/>
+    <path d="M240 52h4v4h-4zM256 52h4v4h-4zM240 56h4v4h-4zM244 56h4v4h-4zM252 56h4v4h-4zM256 56h4v4h-4zM240 60h4v4h-4zM248 60h4v4h-4zM256 60h4v4h-4zM240 64h4v4h-4zM248 64h4v4h-4zM256 64h4v4h-4zM240 68h4v4h-4zM256 68h4v4h-4zM240 72h4v4h-4zM256 72h4v4h-4zM240 76h4v4h-4zM256 76h4v4h-4zM264 52h4v4h-4zM268 52h4v4h-4zM272 52h4v4h-4zM276 52h4v4h-4zM280 52h4v4h-4zM272 56h4v4h-4zM272 60h4v4h-4zM272 64h4v4h-4zM272 68h4v4h-4zM272 72h4v4h-4zM264 76h4v4h-4zM268 76h4v4h-4zM272 76h4v4h-4zM276 76h4v4h-4zM280 76h4v4h-4zM292 52h4v4h-4zM296 52h4v4h-4zM300 52h4v4h-4zM304 52h4v4h-4zM288 56h4v4h-4zM288 60h4v4h-4zM288 64h4v4h-4zM288 68h4v4h-4zM288 72h4v4h-4zM292 76h4v4h-4zM296 76h4v4h-4zM300 76h4v4h-4zM304 76h4v4h-4zM312 52h4v4h-4zM328 52h4v4h-4zM312 56h4v4h-4zM328 56h4v4h-4zM312 60h4v4h-4zM328 60h4v4h-4zM312 64h4v4h-4zM316 64h4v4h-4zM320 64h4v4h-4zM324 64h4v4h-4zM328 64h4v4h-4zM312 68h4v4h-4zM328 68h4v4h-4zM312 72h4v4h-4zM328 72h4v4h-4zM312 76h4v4h-4zM328 76h4v4h-4zM340 52h4v4h-4zM344 52h4v4h-4zM348 52h4v4h-4zM336 56h4v4h-4zM352 56h4v4h-4zM336 60h4v4h-4zM352 60h4v4h-4zM336 64h4v4h-4zM340 64h4v4h-4zM344 64h4v4h-4zM348 64h4v4h-4zM352 64h4v4h-4zM336 68h4v4h-4zM352 68h4v4h-4zM336 72h4v4h-4zM352 72h4v4h-4zM336 76h4v4h-4zM352 76h4v4h-4zM360 52h4v4h-4zM364 52h4v4h-4zM368 52h4v4h-4zM372 52h4v4h-4zM376 52h4v4h-4zM360 56h4v4h-4zM360 60h4v4h-4zM360 64h4v4h-4zM364 64h4v4h-4zM368 64h4v4h-4zM372 64h4v4h-4zM360 68h4v4h-4zM360 72h4v4h-4zM360 76h4v4h-4zM364 76h4v4h-4zM368 76h4v4h-4zM372 76h4v4h-4zM376 76h4v4h-4zM384 52h4v4h-4zM384 56h4v4h-4zM384 60h4v4h-4zM384 64h4v4h-4zM384 68h4v4h-4zM384 72h4v4h-4zM384 76h4v4h-4zM388 76h4v4h-4zM392 76h4v4h-4zM396 76h4v4h-4zM400 76h4v4h-4zM440 52h4v4h-4zM444 52h4v4h-4zM448 52h4v4h-4zM444 56h4v4h-4zM444 60h4v4h-4zM444 64h4v4h-4zM444 68h4v4h-4zM432 72h4v4h-4zM444 72h4v4h-4zM436 76h4v4h-4zM440 76h4v4h-4zM456 52h4v4h-4zM472 52h4v4h-4zM456 56h4v4h-4zM472 56h4v4h-4zM456 60h4v4h-4zM472 60h4v4h-4zM456 64h4v4h-4zM460 64h4v4h-4zM464 64h4v4h-4zM468 64h4v4h-4zM472 64h4v4h-4zM456 68h4v4h-4zM472 68h4v4h-4zM456 72h4v4h-4zM472 72h4v4h-4zM456 76h4v4h-4zM472 76h4v4h-4zM484 52h4v4h-4zM488 52h4v4h-4zM492 52h4v4h-4zM480 56h4v4h-4zM496 56h4v4h-4zM480 60h4v4h-4zM496 60h4v4h-4zM480 64h4v4h-4zM496 64h4v4h-4zM480 68h4v4h-4zM496 68h4v4h-4zM480 72h4v4h-4zM496 72h4v4h-4zM484 76h4v4h-4zM488 76h4v4h-4zM492 76h4v4h-4zM504 52h4v4h-4zM520 52h4v4h-4zM504 56h4v4h-4zM508 56h4v4h-4zM520 56h4v4h-4zM504 60h4v4h-4zM512 60h4v4h-4zM520 60h4v4h-4zM504 64h4v4h-4zM516 64h4v4h-4zM520 64h4v4h-4zM504 68h4v4h-4zM520 68h4v4h-4zM504 72h4v4h-4zM520 72h4v4h-4zM504 76h4v4h-4zM520 76h4v4h-4zM532 52h4v4h-4zM536 52h4v4h-4zM540 52h4v4h-4zM544 52h4v4h-4zM528 56h4v4h-4zM528 60h4v4h-4zM528 64h4v4h-4zM528 68h4v4h-4zM528 72h4v4h-4zM532 76h4v4h-4zM536 76h4v4h-4zM540 76h4v4h-4zM544 76h4v4h-4zM556 52h4v4h-4zM560 52h4v4h-4zM564 52h4v4h-4zM552 56h4v4h-4zM568 56h4v4h-4zM552 60h4v4h-4zM568 60h4v4h-4zM552 64h4v4h-4zM556 64h4v4h-4zM560 64h4v4h-4zM564 64h4v4h-4zM568 64h4v4h-4zM552 68h4v4h-4zM568 68h4v4h-4zM552 72h4v4h-4zM568 72h4v4h-4zM552 76h4v4h-4zM568 76h4v4h-4zM576 52h4v4h-4zM580 52h4v4h-4zM584 52h4v4h-4zM588 52h4v4h-4zM576 56h4v4h-4zM592 56h4v4h-4zM576 60h4v4h-4zM592 60h4v4h-4zM576 64h4v4h-4zM580 64h4v4h-4zM584 64h4v4h-4zM588 64h4v4h-4zM576 68h4v4h-4zM584 68h4v4h-4zM576 72h4v4h-4zM588 72h4v4h-4zM576 76h4v4h-4zM592 76h4v4h-4zM600 52h4v4h-4zM616 52h4v4h-4zM600 56h4v4h-4zM616 56h4v4h-4zM604 60h4v4h-4zM612 60h4v4h-4zM608 64h4v4h-4zM608 68h4v4h-4zM608 72h4v4h-4zM608 76h4v4h-4z" fill="#302518" shape-rendering="crispEdges" aria-hidden="true"/>
+
+    <circle cx="768" cy="64" r="28" fill="#0f141d" shape-rendering="geometricPrecision"/>
+    <circle cx="768" cy="64" r="24" fill="#f4e8cf" shape-rendering="geometricPrecision"/>
+    <path d="M757 57l11 7 8-20" stroke="#322a20" stroke-width="3"
+          fill="none" shape-rendering="geometricPrecision"/>
+
+    <path class="lamp animated" d="M248 264h120l-44-108h-42z" fill="#f2d27a" opacity=".09"/>
+    <path d="M296 153h8v103h-8z M282 252h40v12h-40z" fill="#424650"/>
+    <rect x="280" y="136" width="48" height="20" fill="#f6d364"/>
+
+    <rect x="328" y="112" width="240" height="144" fill="#3b4352"/>
+    <rect x="336" y="120" width="224" height="128" fill="#0d1728"/>
+    <g clip-path="url(#screen)">
+      <g class="feed animated mono" font-size="10" shape-rendering="auto">
+        <text x="343" y="137" fill="#b9c8dd">$ git log --oneline</text>
+        <text x="343" y="154" fill="#61db83">mjhoncaryy: Update README.md</text>
+        <text x="343" y="171" fill="#61db83">mjhoncaryy: Revise README with updated info and visuals</text>
+        <text x="343" y="188" fill="#61db83">ascii-wallpaper: Initial commit</text>
+        <text x="343" y="205" fill="#61db83">beasiswa.in: feat(search): improve scholarship discovery</text>
+        <text x="343" y="222" fill="#61db83">beasiswa.in: docs: update README</text>
+        <text x="343" y="239" fill="#61db83">mjhoncaryy: Remove sensor flowchart from README</text>
+        <text x="343" y="256" fill="#61db83">beasiswa.in: feat(web): add theme selection and refresh interface</text>
+        <text x="343" y="273" fill="#b9c8dd">$ git log --oneline</text>
+        <text x="343" y="290" fill="#61db83">mjhoncaryy: Update README.md</text>
+        <text x="343" y="307" fill="#61db83">mjhoncaryy: Revise README with updated info and visuals</text>
+        <text x="343" y="324" fill="#61db83">ascii-wallpaper: Initial commit</text>
+        <text x="343" y="341" fill="#61db83">beasiswa.in: feat(search): improve scholarship discovery</text>
+        <text x="343" y="358" fill="#61db83">beasiswa.in: docs: update README</text>
+        <text x="343" y="375" fill="#61db83">mjhoncaryy: Remove sensor flowchart from README</text>
+        <text x="343" y="392" fill="#61db83">beasiswa.in: feat(web): add theme selection and refresh interface</text>
+      </g>
+    </g>
+    <path d="M388 252h120v12H388z M384 264h96v4h-96z" fill="#525964"/>
+
+    <path d="M552 232h24v8h8v12h-8v12h-24z" fill="#f0e4ce"/>
+    <path d="M576 244h4v4h-4z" fill="var(--wall)"/>
+    <path class="steam animated" d="M556 213h4v14h-4z M564 216h4v12h-4z M572 218h4v10h-4z" fill="#b8c6d5"/>
+    <path d="M264 264h368v16H264z" fill="var(--wood)"/>
+    <path d="M264 280h368v8H264z M280 288h12v64h-12z M604 288h12v64h-12z" fill="#513725"/>
+    <path d="M496 240h12v56h-12z M440 296h72v12h-72z M468 308h12v52h-12z" fill="#303942"/>
+
+    <path d="M680 176h176v12H680z M680 248h176v12H680z" fill="var(--wood)"/>
+    <path d="M680 184h176v4H680z M680 256h176v4H680z" fill="#523a29"/>
+    <g>
+      <title>TypeScript</title>
+      <rect x="684" y="140" width="28" height="36" fill="#2d78bc"/>
+      <rect x="684" y="148" width="28" height="4" fill="#1b5187"/>
+    </g>
+    <g>
+      <title>Python</title>
+      <rect x="716" y="132" width="20" height="44" fill="#286a8d"/>
+      <rect x="716" y="140" width="20" height="4" fill="#1d4f76"/>
+    </g>
+    <g>
+      <title>JavaScript</title>
+      <rect x="740" y="140" width="12" height="36" fill="#673a97"/>
+      <rect x="740" y="148" width="12" height="4" fill="#47256c"/>
+    </g>
+    <g>
+      <title>HTML</title>
+      <rect x="756" y="139" width="12" height="37" fill="#d95a37"/>
+      <rect x="756" y="147" width="12" height="4" fill="#a83c25"/>
+    </g>
+    <g>
+      <title>CSS</title>
+      <rect x="772" y="128" width="8" height="48" fill="#e6bf4f"/>
+      <rect x="772" y="136" width="8" height="4" fill="#a58234"/>
+    </g>
+
+    <path class="leaves animated" d="M164 248h8v64h-8z M144 264h24v12h-24z M172 256h28v12h-28z
+             M136 284h32v12h-32z M176 280h24v12h-24z" fill="#32a347"/>
+    <path d="M140 312h56v8h-4v40h-48v-40h-4z" fill="#905a3b"/>
+    <path d="M140 312h56v8h-56z" fill="#a26b48"/>
+
+    <g class="cat animated">
+      <path class="tail animated" d="M680 344h28v8h-28z" fill="#c37c38"/>
+      <path d="M704 336h48v-16h8v5h8v-5h8v24h-8v16h-64z" fill="#e7a354"/>
+      <path d="M710 344h42v4h-42z" fill="#bd793d"/>
+      <path d="M752 324h8v4h-8z M768 324h8v4h-8z" fill="#b47438"/>
+    </g>
+    <g class="sleep animated">
+      <path d="M785 285h3v3h-3zM788 285h3v3h-3zM791 285h3v3h-3zM794 285h3v3h-3zM797 285h3v3h-3zM797 288h3v3h-3zM794 291h3v3h-3zM791 294h3v3h-3zM788 297h3v3h-3zM785 300h3v3h-3zM785 303h3v3h-3zM788 303h3v3h-3zM791 303h3v3h-3zM794 303h3v3h-3zM797 303h3v3h-3z" fill="#9aabc1" shape-rendering="crispEdges" aria-hidden="true"/>
+    </g>
+  </g>
+</svg>

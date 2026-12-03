@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="168" viewBox="0 0 430 168" role="img" aria-labelledby="title description">
+  <title id="title">Resiscolor_4_Bands_Calculator_Resistor</title>
+  <desc id="description">4-band resistor calculator. HTML. 0 stars.</desc>
+  <style>
+svg {
+  --panel: #161b22;
+  --border: #2a3038;
+  --text: #f0f6fc;
+  --muted: #a4b1c0;
+  --accent: #55cf67;
+  --empty: #222a35;
+  --level1: #0e4429;
+  --level2: #006d32;
+  --level3: #26a641;
+  --level4: #39d353;
+}
+@media (prefers-color-scheme: light) {
+  svg {
+    --panel: #f6f8fa;
+    --border: #d0d7de;
+    --text: #1f2328;
+    --muted: #505b68;
+    --accent: #1a7632;
+    --empty: #e2e8ee;
+    --level1: #b1e5ba;
+    --level2: #59c370;
+    --level3: #309c4a;
+    --level4: #176d33;
+  }
+}
+.sans { font-family: system-ui, sans-serif; }
+.mono { font-family: "Courier New", monospace; }
+.sprite { animation: bob 3.4s steps(3, end) infinite alternate; }
+@keyframes bob { from { transform: translateY(3px); } to { transform: translateY(-3px); } }
+@media (prefers-reduced-motion: reduce) {
+  .animated { animation: none; }
+}
+  </style>
+<rect x=".5" y=".5" width="429" height="167" rx="12" fill="var(--panel)" stroke="var(--border)"/>
+  <rect x="14" y="34" width="100" height="100" rx="8" fill="#642510"/>
+  <g class="sprite animated" shape-rendering="crispEdges">
+    <rect x="22" y="40" width="12" height="12" fill="#d8502b"/><rect x="94" y="40" width="12" height="12" fill="#d8502b"/><rect x="34" y="40" width="12" height="12" fill="#d8502b"/><rect x="82" y="40" width="12" height="12" fill="#d8502b"/><rect x="46" y="40" width="12" height="12" fill="#d8502b"/><rect x="70" y="40" width="12" height="12" fill="#d8502b"/><rect x="58" y="40" width="12" height="12" fill="#d8502b"/><rect x="22" y="52" width="12" height="12" fill="#f97247"/><rect x="94" y="52" width="12" height="12" fill="#f97247"/><rect x="46" y="52" width="12" height="12" fill="#d8502b"/><rect x="70" y="52" width="12" height="12" fill="#d8502b"/><rect x="22" y="64" width="12" height="12" fill="#f97247"/><rect x="94" y="64" width="12" height="12" fill="#f97247"/><rect x="34" y="76" width="12" height="12" fill="#d8502b"/><rect x="82" y="76" width="12" height="12" fill="#d8502b"/><rect x="34" y="88" width="12" height="12" fill="#d8502b"/><rect x="82" y="88" width="12" height="12" fill="#d8502b"/><rect x="58" y="88" width="12" height="12" fill="#d8502b"/><rect x="58" y="100" width="12" height="12" fill="#d8502b"/><rect x="22" y="112" width="12" height="12" fill="#d8502b"/><rect x="94" y="112" width="12" height="12" fill="#d8502b"/><rect x="46" y="112" width="12" height="12" fill="#f97247"/><rect x="70" y="112" width="12" height="12" fill="#f97247"/><rect x="58" y="112" width="12" height="12" fill="#f97247"/>
+  </g>
+  <text x="132" y="45" class="mono" font-size="14" font-weight="bold" fill="var(--text)">Resiscolor_4_Bands_Calc…</text>
+  <text x="132" y="71" class="sans" font-size="13" fill="var(--muted)">4-band resistor calculator</text>
+  <path d="M137 138v4h5v3h-3v5h-2v-3h-3v3h-2v-5h-2v-3h5v-4z" fill="var(--accent)"/>
+  <path d="M158 138h2v2h-2zM160 138h2v2h-2zM162 138h2v2h-2zM156 140h2v2h-2zM164 140h2v2h-2zM156 142h2v2h-2zM162 142h2v2h-2zM164 142h2v2h-2zM156 144h2v2h-2zM160 144h2v2h-2zM164 144h2v2h-2zM156 146h2v2h-2zM158 146h2v2h-2zM164 146h2v2h-2zM156 148h2v2h-2zM164 148h2v2h-2zM158 150h2v2h-2zM160 150h2v2h-2zM162 150h2v2h-2z" fill="var(--accent)" shape-rendering="crispEdges" aria-hidden="true"/>
+  <g transform="translate(359 137)">
+    <path d="M0 0h14l-1.3 14-5.7 1.5L1.3 14z" fill="#e44d26"/><path d="M3.5 3h7l-.2 2H5.8l.1 1.3h4.3l-.5 4.9-2.7.8-2.6-.8-.2-2h1.7l.1.7 1.1.3 1.2-.3.2-1.8H4z" fill="#f9e3d8"/>
+    <text x="23" y="13" class="mono" font-size="12" fill="var(--muted)">HTML</text>
+  </g>
+</svg>

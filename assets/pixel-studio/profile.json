@@ -1,0 +1,50 @@
+{
+  "name": "Michael Jhoncary",
+  "username": "mjhoncaryy",
+  "bio": "i build ESP32 projects and spend way too long calibrating that one pH sensor.",
+  "location": "Indonesia",
+  "followers": 10,
+  "repository_count": 21,
+  "stars": 0,
+  "commit_count": 32090,
+  "pull_requests": 11,
+  "commit_log": [
+    "mjhoncaryy: Update README.md",
+    "mjhoncaryy: Revise README with updated info and visuals",
+    "ascii-wallpaper: Initial commit",
+    "beasiswa.in: feat(search): improve scholarship discovery",
+    "beasiswa.in: docs: update README",
+    "mjhoncaryy: Remove sensor flowchart from README",
+    "beasiswa.in: feat(web): add theme selection and refresh interface"
+  ],
+  "languages": [
+    "TypeScript",
+    "Python",
+    "JavaScript",
+    "HTML",
+    "CSS"
+  ],
+  "projects": [
+    {
+      "name": "Resiscolor_4_Bands_Calculator_Resistor",
+      "description": "4-band resistor calculator",
+      "language": "HTML",
+      "stars": 0
+    },
+    {
+      "name": "beasiswa.in",
+      "description": "Scholarship search platform",
+      "language": "TypeScript",
+      "stars": 0
+    }
+  ],
+  "contributions": {
+    "start": "2025-11-30",
+    "through": "2026-12-03",
+    "levels": "213323423412444441143314213334141110222021221102202201201001201001012221200102002212122220210120202222200121022112220201200020020102101012212002211220121202012002000011012112222210202220122002210021122221122221121110221212211111100102012122121100221012122212012210001101020210002211212020020100020221221212112020010022110110010221312333232333213212132322222233131110011",
+    "year_total": 6800,
+    "current_streak": 2,
+    "best_streak": 38
+  },
+  "avatar": "data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIADAAMAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APLzcTomJCzRZOxuwJA6fpUlnrEltuWI4Y8c8j8v1pobMEYZQygSnBH+z16/5x3qS4giltY1A8to1UA7QA2cHk+vNZtIVjeu/E+pXGjm2e5kLsPnkD4wvocdR8x/+v0rEub17qVldVfcwzLEoUNjjPQfyqvb24ZeWDnA+T3J6f1qNbYtMY5HjhwN3qM4yB+lO4uVHsWgXk9l4AnttWtdsbuiwhirb03nPQY49+tcDqms30U4jS4ZICD5aqoQL+AwP0pU8TXkWnDTZTHJDFjygPupjPoefX/9dZNx9pltRcb0dUJBOCcEAfzxUSbctdilFcpkpb3uFBQ4YEDEgpPsl/IgBQ7MFs7sjA6n8K9WMenBUVLThCWAZgcH1GAMVH9l04NkWMWMYwXbH86XObOg+55YdL1LeV8qTjoefTIFbvhrS7ifV4La7tpJYZAyswOCvDYI9xxge9dk1hYHOLdF+hNT2kZtzI9pGzyKu4Ise8nBGcDrnGacppoI0mnc4G+0q9tb+W3CGVYiVEnTcuODj3BH50+G0nVMG2UHOGIkOG/D8TXW2FwbtruaRHG6diqzJyBgdj75rQQRMQpto2J6YGD+lJuIlSluUC5o3mo8k1cs9MuL4FxiOBfvyvwo/wAT7CsnJLVnTYgD+prr/CELWct9dTRMXS2+SLIDEEjJx27cnsaox2kGnwJJCmGkQmOR1JkkIx90DhBg9Tz71a0Nrm3uo/NKKhJEqffMinqCRxnnrz2rlliOZ8sVcdjEnuYdsl1NE8k8jFginCnJ6cc+nT1qdDqbTSxW0KWyjADuQceuAOfoTirOtXmn2GsStp0EtwzD5mjQHBPUBuoHsKrJdapcKCkEduh/v5JqXh3N3m7oV1c//9k="
+}
